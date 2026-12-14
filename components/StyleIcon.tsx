@@ -6,15 +6,15 @@ import {
   Sprout,
   Users,
 } from 'lucide-react';
-import {LeadershipStyleId} from '../types/leadership';
+import {LeadershipStyleSlug} from '@/types/leadership';
 
 interface StyleIconProps {
-  styleId: LeadershipStyleId;
+  slug: LeadershipStyleSlug;
   className?: string;
 }
 
-export function StyleIcon({styleId, className = 'w-5 h-5'}: StyleIconProps) {
-  switch (styleId) {
+export function StyleIcon({slug, className = 'w-5 h-5'}: StyleIconProps) {
+  switch (slug) {
     case 'coercive':
       return <ShieldAlert className={className} aria-hidden="true" />;
     case 'authoritative':
