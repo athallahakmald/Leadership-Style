@@ -1,0 +1,6 @@
+{
+  "name": "Leadership Style Explorer — EMTEK Leadership Training",
+  "description": "Interactive corporate leadership learning companion based on Daniel Goleman's Six Leadership Styles for PT Elang Mahkota Teknologi (EMTEK) Leadership Training: Self Leadership with Integrity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
